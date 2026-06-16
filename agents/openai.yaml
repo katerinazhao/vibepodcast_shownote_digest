@@ -1,0 +1,4 @@
+interface:
+  display_name: "播客关键摘要"
+  short_description: "将本地播客音频转成时间轴关键信息摘要"
+  default_prompt: "Use $vibepodcast_shownote_digest to turn a local podcast audio file into a concise timestamped key-information digest."
